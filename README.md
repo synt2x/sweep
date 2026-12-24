@@ -38,9 +38,28 @@ No telemetry. No accounts. No "magic optimizer".
 - **macOS:** Caches, Logs, Trash, browser caches, Xcode DerivedData (optional), old iOS backups (optional)
 - **Linux:** User cache, thumbnails, Trash, browser caches, `/tmp` / `/var/tmp` (optional)
 
-## Get Sweep
+## Install
 
-Download the latest Windows build from [Releases](https://github.com/synt2x/sweep/releases/latest).
+### Windows (ready-to-run)
+
+1. Open [Releases](https://github.com/synt2x/sweep/releases/latest)
+2. Download `Sweep-v0.1.0-windows-x64.exe`
+3. Run the file (WebView2 required; included on Windows 11 / current Windows 10)
+
+### macOS / Linux (build from source)
+
+```bash
+git clone https://github.com/synt2x/sweep.git
+cd sweep
+npm install
+npm run tauri dev
+```
+
+Build a release binary:
+
+```bash
+npm run tauri build
+```
 
 ## Build from source
 
