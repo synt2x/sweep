@@ -80,7 +80,7 @@ function useCountUp(target: number, duration = 600) {
 export default function App() {
   const [lang, setLang] = useState<Lang>(detectLang());
   const tr = (key: string, vars?: Record<string, string | number>) => t(lang, key, vars);
-  const changeLang = (l: Lang) => { setLang(l); localStorage.setItem("rinse_lang", l); };
+  const changeLang = (l: Lang) => { setLang(l); localStorage.setItem("sweep_lang", l); };
   const [view, setView] = useState<View>("clean");
   const [categories, setCategories] = useState<CategoryDef[]>([]);
   const [selected, setSelected] = useState<Set<string>>(new Set());
@@ -231,7 +231,7 @@ export default function App() {
       <header className="topbar">
         <div className="brand">
           <div className="brand-mark"><img src="/logo.png" alt="" className="brand-logo" /></div>
-          <span className="brand-name">Rinse</span>
+          <span className="brand-name">Sweep</span>
         </div>
         <nav className="nav">
           <button className={`nav-pill ${view === "clean" ? "active" : ""}`} onClick={() => setView("clean")}>{tr("clean")}</button>
@@ -439,7 +439,7 @@ export default function App() {
               <div className="set-card">
                 <h3 className="set-title">{tr("about")}</h3>
                 <div className="about">
-                  <div className="about-name">Rinse</div>
+                  <div className="about-name">Sweep</div>
                   <div className="about-ver">Version {appVersion} · Windows</div>
                   <p className="about-desc">Open-source Windows cleaner built with Rust and Tauri. It only touches known junk locations, and it always asks first.</p>
                   <div className="about-actions">
@@ -459,7 +459,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        <span>Rinse v{appVersion}</span>
+        <span>Sweep v{appVersion}</span>
         <span className="footer-sep">·</span>
         <span className="muted">{tr("safeByDefault")}</span>
       </footer>

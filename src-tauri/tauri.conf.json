@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Rinse",
+  "productName": "Sweep",
   "version": "0.1.0",
-  "identifier": "com.rinse.app",
+  "identifier": "com.sweep.app",
   "build": {
     "beforeDevCommand": "npm run dev",
     "devUrl": "http://localhost:1420",
@@ -13,7 +13,7 @@
     "withGlobalTauri": false,
     "windows": [
       {
-        "title": "Rinse",
+        "title": "Sweep",
         "label": "main",
         "width": 1180,
         "height": 800,
@@ -24,7 +24,7 @@
         "transparent": false,
         "center": true,
         "visible": true,
-        "backgroundColor": "#091018"
+        "backgroundColor": "#0c100a"
       }
     ],
     "security": {
@@ -47,6 +47,6 @@
       }
     },
     "shortDescription": "A fresh, safe Windows junk cleaner",
-    "longDescription": "Rinse finds the junk. You decide what goes."
+    "longDescription": "Sweep finds the junk. You decide what goes."
   }
 }

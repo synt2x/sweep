@@ -54,7 +54,7 @@ impl Default for Settings {
 }
 
 fn settings_dir() -> Option<PathBuf> {
-    BaseDirs::new().map(|b| b.data_local_dir().join("Rinse"))
+    BaseDirs::new().map(|b| b.data_local_dir().join("Sweep"))
 }
 
 fn settings_path() -> Option<PathBuf> {

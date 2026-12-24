@@ -38,7 +38,7 @@ pub fn is_admin() -> bool {
 #[tauri::command]
 pub fn get_app_info() -> serde_json::Value {
     serde_json::json!({
-        "name": "Rinse",
+        "name": "Sweep",
         "version": env!("CARGO_PKG_VERSION"),
         "os": std::env::consts::OS,
         "arch": std::env::consts::ARCH,
@@ -97,7 +97,7 @@ pub async fn clean_categories(
 #[tauri::command]
 pub fn open_settings_folder() -> Result<(), String> {
     let dir = directories::BaseDirs::new()
-        .map(|b| b.data_local_dir().join("Rinse"))
+        .map(|b| b.data_local_dir().join("Sweep"))
         .ok_or_else(|| "No settings dir".to_string())?;
     std::fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
     open::that(dir).map_err(|e| e.to_string())

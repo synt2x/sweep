@@ -129,7 +129,7 @@ pub fn run() {
             register_hotkey(&handle, &s);
 
             // Tray
-            let open_i = MenuItem::with_id(app, "open", "Open Rinse", true, None::<&str>)?;
+            let open_i = MenuItem::with_id(app, "open", "Open Sweep", true, None::<&str>)?;
             let clean_i =
                 MenuItem::with_id(app, "clean", "Clean now (recommended)", true, None::<&str>)?;
             let settings_i = MenuItem::with_id(app, "settings", "Settings", true, None::<&str>)?;
@@ -138,7 +138,7 @@ pub fn run() {
 
             let mut tray_builder = TrayIconBuilder::new()
                 .menu(&menu)
-                .tooltip("Rinse")
+                .tooltip("Sweep")
                 .on_menu_event(|app, event| match event.id.as_ref() {
                     "open" => show_main(app),
                     "clean" => {
@@ -209,7 +209,7 @@ pub fn run() {
 
     builder
         .run(tauri::generate_context!())
-        .expect("error while running Rinse");
+        .expect("error while running Sweep");
 }
 
 #[tauri::command]

@@ -1,14 +1,14 @@
 [package]
-name = "rinse"
+name = "sweep"
 version = "0.1.0"
 description = "A fresh, safe Windows junk cleaner"
-authors = ["Rinse contributors"]
+authors = ["Sweep contributors"]
 license = "MIT"
 edition = "2021"
 rust-version = "1.77"
 
 [lib]
-name = "rinse_lib"
+name = "sweep_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [build-dependencies]

@@ -18,7 +18,7 @@ export const LANGS: { id: Lang; label: string }[] = [
 type Dict = Record<string, string>;
 const en: Dict = {
   clean: "Clean", settings: "Settings", admin: "Admin", standard: "Standard", elevate: "Elevate",
-  windowsCleanup: "Windows cleanup", heroTitleA: "Your PC could use", heroTitleB: "a rinse.",
+  windowsCleanup: "Windows cleanup", heroTitleA: "Your PC could use", heroTitleB: "a sweep.",
   heroSub: "Scan safely, see what's taking space, then clean only what you choose. No surprises.",
   analyze: "Analyze", scanning: "Scanning...", cleanSelected: "Clean selected", recommended: "Recommended",
   found: "Found", freed: "Freed", selected: "Selected", mode: "Mode", ready: "Ready", cleaning: "Cleaning",
@@ -30,14 +30,14 @@ const en: Dict = {
   cancel: "Cancel", yesClean: "Yes, clean now",
   settingsTitle: "Make it yours.", settingsSub: "A few sensible options. No dark patterns.",
   preferences: "Preferences", general: "General",
-  startWithSystem: "Start with system", startWithSystemDesc: "Launch Rinse quietly when you sign in.",
+  startWithSystem: "Start with system", startWithSystemDesc: "Launch Sweep quietly when you sign in.",
   startMinimized: "Start minimized to tray", startMinimizedDesc: "Keep it out of the way on startup.",
-  closeToTray: "Close to tray", closeToTrayDesc: "Closing the window keeps Rinse running in the tray.",
+  closeToTray: "Close to tray", closeToTrayDesc: "Closing the window keeps Sweep running in the tray.",
   autoCleanup: "Automatic cleanup", autoCleanupDesc: "Run the recommended cleanup automatically in the background.",
   autoCleanupToggle: "Clean on a schedule",
   interval: "Interval", intervalDesc: "How often to run automatic cleanup.",
   everyMin: "Every {n} min", everyHr: "Every {n} hr",
-  hotkey: "Global hotkey", enableHotkey: "Enable hotkey", enableHotkeyDesc: "Bring Rinse to front from anywhere.",
+  hotkey: "Global hotkey", enableHotkey: "Enable hotkey", enableHotkeyDesc: "Bring Sweep to front from anywhere.",
   shortcut: "Shortcut", shortcutDesc: "Modifier keys + a letter.",
   about: "About", aboutDesc: "Open-source cleaner built with Rust and Tauri. It only touches known junk locations, and it always asks first.",
   openDataFolder: "Open data folder", github: "GitHub",
@@ -64,14 +64,14 @@ const ru: Dict = {
   cancel: "Отмена", yesClean: "Да, очистить",
   settingsTitle: "Настройте под себя.", settingsSub: "Только нужные опции. Без лишнего.",
   preferences: "Параметры", general: "Общие",
-  startWithSystem: "Запускать с системой", startWithSystemDesc: "Тихо запускать Rinse при входе в систему.",
+  startWithSystem: "Запускать с системой", startWithSystemDesc: "Тихо запускать Sweep при входе в систему.",
   startMinimized: "Запускать в трее", startMinimizedDesc: "Не показывать окно при запуске.",
-  closeToTray: "Сворачивать в трей", closeToTrayDesc: "При закрытии окна Rinse остаётся в трее.",
+  closeToTray: "Сворачивать в трей", closeToTrayDesc: "При закрытии окна Sweep остаётся в трее.",
   autoCleanup: "Автоочистка", autoCleanupDesc: "Автоматически запускать рекомендуемую очистку в фоне.",
   autoCleanupToggle: "Очищать по расписанию",
   interval: "Интервал", intervalDesc: "Как часто запускать автоочистку.",
   everyMin: "Каждые {n} мин", everyHr: "Каждые {n} ч",
-  hotkey: "Горячая клавиша", enableHotkey: "Включить хоткей", enableHotkeyDesc: "Открывать Rinse из любого места.",
+  hotkey: "Горячая клавиша", enableHotkey: "Включить хоткей", enableHotkeyDesc: "Открывать Sweep из любого места.",
   shortcut: "Сочетание", shortcutDesc: "Клавиши-модификаторы + буква.",
   about: "О программе", aboutDesc: "Открытый очиститель на Rust и Tauri. Работает только с известными мусорными папками и всегда спрашивает перед удалением.",
   openDataFolder: "Папка данных", github: "GitHub",
@@ -106,7 +106,7 @@ export function t(lang: Lang, key: string, vars?: Record<string, string | number
 }
 
 export function detectLang(): Lang {
-  const saved = localStorage.getItem("rinse_lang");
+  const saved = localStorage.getItem("sweep_lang");
   if (saved && dicts[saved as Lang]) return saved as Lang;
   const n = navigator.language.toLowerCase();
   if (n.startsWith("ru")) return "ru";
