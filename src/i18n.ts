@@ -39,7 +39,7 @@ const en: Dict = {
   everyMin: "Every {n} min", everyHr: "Every {n} hr",
   hotkey: "Global hotkey", enableHotkey: "Enable hotkey", enableHotkeyDesc: "Bring Sweep to front from anywhere.",
   shortcut: "Shortcut", shortcutDesc: "Modifier keys + a letter.",
-  about: "About", aboutDesc: "Open-source cleaner built with Rust and Tauri. It only touches known junk locations, and it always asks first.",
+  about: "About", aboutDesc: "Sweep is a fast, open-source system cleaner built with Rust and Tauri. It scans known junk locations, shows what it finds, and removes only what you approve.",
   openDataFolder: "Open data folder", github: "GitHub",
   saveSettings: "Save settings", unsaved: "Unsaved changes", allSaved: "All changes saved",
   language: "Language", languageDesc: "Choose interface language.",
