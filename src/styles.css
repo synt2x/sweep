@@ -75,7 +75,7 @@ img { display: block; }
   background: rgba(255,255,255,0.05); border: 1px solid var(--border);
 }
 .brand-logo { width: 24px; height: 24px; object-fit: contain; }
-.brand-name { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
+.brand-name { font-size: 24px; font-weight: 800; letter-spacing: -0.03em; text-transform: uppercase; }
 
 .nav { display: flex; gap: 6px; padding: 4px; background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 999px; flex-wrap: wrap; }
 .nav-pill {

@@ -1,6 +1,9 @@
 <div align="center">
   <img src="assets/banner.png" alt="Sweep" width="100%" />
 
+  <h1>SWEEP</h1>
+  <p><strong>Clean your system. Fast.</strong></p>
+
   <p>
     <a href="https://github.com/synt2x/sweep/releases/latest"><img src="https://img.shields.io/badge/Download-Windows-1f2a18?style=for-the-badge&logo=github&logoColor=B8FF66" alt="Download" /></a>
     <img src="https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-1f2a18?style=for-the-badge&logoColor=D4FF8A" alt="Platforms" />
